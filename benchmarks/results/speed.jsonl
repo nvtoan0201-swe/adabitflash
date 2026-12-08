@@ -1,0 +1,11 @@
+{"bits": "6", "exact_layers": [0, 7, 9]}
+{"ctx": 4096, "kind": "fp16", "ttft_s": 0.28, "decode_tok_s": 104.7}
+{"ctx": 4096, "kind": "abf6", "ttft_s": 0.24, "decode_tok_s": 91.6}
+{"ctx": 16384, "kind": "fp16", "ttft_s": 1.72, "decode_tok_s": 96.9}
+{"ctx": 16384, "kind": "abf6", "ttft_s": 1.57, "decode_tok_s": 91.5}
+{"ctx": 32768, "kind": "fp16", "ttft_s": 5.42, "decode_tok_s": 73.7}
+{"ctx": 32768, "kind": "abf6", "ttft_s": 5.12, "decode_tok_s": 91.8}
+{"ctx": 65536, "kind": "fp16", "ttft_s": 20.08, "decode_tok_s": 48.1}
+{"ctx": 65536, "kind": "abf6", "ttft_s": 18.08, "decode_tok_s": 91.1}
+{"ctx": 131072, "kind": "fp16", "ttft_s": 75.03, "decode_tok_s": 28.4}
+{"ctx": 131072, "kind": "abf6", "ttft_s": 83.9, "decode_tok_s": 49.2}

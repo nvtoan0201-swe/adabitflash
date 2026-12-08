@@ -1,0 +1,22 @@
+# Planning documents (ignored from git)
+plans/
+PRODUCTION_PLAN.md
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Native CUDA / C++ build outputs
+*.so
+*.o
+*.a
+*.cubin
+*.fatbin
+*.ptx.tmp
+.pytest_cache/

@@ -1,0 +1,7 @@
+{"bits": "6", "exact_layers": [0, 7, 9]}
+{"ctx": 131072, "kind": "abf6", "acc": 0.5, "n": 10, "active_ratio_last_layer": 1.0}
+{"bits": "6", "exact_layers": [0, 7, 9]}
+{"ctx": 65536, "kind": "fp16", "acc": 0.75, "n": 20, "active_ratio_last_layer": null}
+{"ctx": 65536, "kind": "abf6", "acc": 0.75, "n": 20, "active_ratio_last_layer": 1.0}
+{"ctx": 131072, "kind": "fp16", "acc": 0.4, "n": 10, "note": "fresh process, PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True"}
+{"ctx": 131072, "kind": "exact_all_layers_via_abf_integration", "result": "OOM (raw KV buffers with 2x growth + GQA expansion)"}

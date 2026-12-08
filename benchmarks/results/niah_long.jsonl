@@ -1,0 +1,6 @@
+{"bits": "6", "exact_layers": [0, 7, 9]}
+{"bits": "4", "exact_layers": [0, 3, 4, 5, 7, 8, 9, 13, 16, 18, 19]}
+{"ctx": 65536, "kind": "fp16", "acc": 0.9, "n": 10, "active_ratio_last_layer": null}
+{"ctx": 65536, "kind": "abf6", "acc": 0.8, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 65536, "kind": "abf4", "acc": 0.7, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 131072, "kind": "fp16", "result": "OOM in this process after the 64K runs (fragmentation); a fresh process completes, see niah_long2.jsonl"}

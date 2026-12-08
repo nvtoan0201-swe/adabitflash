@@ -1,0 +1,10 @@
+{"note": "8K-32K, Qwen2.5-0.5B, 5 depths x 2 trials; abf4 measured before the 6-bit-query change"}
+{"ctx": 8192, "kind": "abf4", "acc": 1.0, "n": 10, "active_ratio_last_layer": null}
+{"ctx": 8192, "kind": "abf6", "acc": 1.0, "n": 10, "active_ratio_last_layer": null}
+{"ctx": 8192, "kind": "fp16", "acc": 1.0, "n": 10, "active_ratio_last_layer": null}
+{"ctx": 16384, "kind": "abf4", "acc": 1.0, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 16384, "kind": "abf6", "acc": 1.0, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 16384, "kind": "fp16", "acc": 1.0, "n": 10, "active_ratio_last_layer": null}
+{"ctx": 32768, "kind": "abf4", "acc": 0.8, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 32768, "kind": "abf6", "acc": 0.9, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 32768, "kind": "fp16", "acc": 0.9, "n": 10, "active_ratio_last_layer": null}

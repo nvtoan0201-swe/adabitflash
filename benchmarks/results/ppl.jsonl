@@ -1,0 +1,11 @@
+{"bits": "6", "exact_layers": [0, 4]}
+{"bits": "auto", "exact_layers": [0, 4], "layer_bits": [6, 4, 4, 6, 6, 4, 6, 6, 6, 6, 6, 6, 4, 6, 6, 4, 6, 6, 6, 6, 4, 4, 4, 4], "avg_bits_non_exact": 5.181818181818182}
+{"bits": "4", "exact_layers": [0, 4, 7, 8, 9, 11, 16, 18]}
+{"ctx": 8192, "kind": "fp16", "ppl_prefill": 11.04815234901742, "ppl_decode": 15.943619821067898}
+{"ctx": 8192, "kind": "abf6", "ppl_prefill": 11.060022059497921, "ppl_decode": 15.910919136644804}
+{"ctx": 8192, "kind": "abfauto", "ppl_prefill": 11.08814184110704, "ppl_decode": 16.381387773261096}
+{"ctx": 8192, "kind": "abf4", "ppl_prefill": 11.131056468180285, "ppl_decode": 16.450672421116174}
+{"ctx": 32768, "kind": "fp16", "ppl_prefill": 12.01967123613073, "ppl_decode": 12.601837081734423}
+{"ctx": 32768, "kind": "abf6", "ppl_prefill": 12.046205850389232, "ppl_decode": 12.654307482096817}
+{"ctx": 32768, "kind": "abfauto", "ppl_prefill": 12.114970851736068, "ppl_decode": 12.784278760762694}
+{"ctx": 32768, "kind": "abf4", "ppl_prefill": 12.139347432494084, "ppl_decode": 12.769840746614774}

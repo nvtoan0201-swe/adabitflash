@@ -1,0 +1,13 @@
+{"round": 0, "ctx": 4096, "tokens_total": 8192, "device_used_MB": 2401, "vram_pages": 3040, "ddr5_pages": 0, "demotions": 0}
+{"round": 1, "ctx": 16384, "tokens_total": 16384, "device_used_MB": 3005, "vram_pages": 5456, "ddr5_pages": 656, "demotions": 656}
+{"round": 2, "ctx": 32768, "tokens_total": 24576, "device_used_MB": 3007, "vram_pages": 5456, "ddr5_pages": 4752, "demotions": 5408}
+{"round": 3, "ctx": 8192, "tokens_total": 32768, "device_used_MB": 3007, "vram_pages": 4064, "ddr5_pages": 0, "demotions": 5408}
+{"round": 4, "ctx": 4096, "tokens_total": 40960, "device_used_MB": 3007, "vram_pages": 3040, "ddr5_pages": 0, "demotions": 5408}
+{"round": 5, "ctx": 16384, "tokens_total": 49152, "device_used_MB": 3007, "vram_pages": 5456, "ddr5_pages": 656, "demotions": 6064}
+{"round": 6, "ctx": 32768, "tokens_total": 57344, "device_used_MB": 3007, "vram_pages": 5456, "ddr5_pages": 4752, "demotions": 10816}
+{"round": 7, "ctx": 8192, "tokens_total": 65536, "device_used_MB": 3007, "vram_pages": 4064, "ddr5_pages": 0, "demotions": 10816}
+{"round": 8, "ctx": 4096, "tokens_total": 73728, "device_used_MB": 3007, "vram_pages": 3040, "ddr5_pages": 0, "demotions": 10816}
+{"round": 9, "ctx": 16384, "tokens_total": 81920, "device_used_MB": 3007, "vram_pages": 5456, "ddr5_pages": 656, "demotions": 11472}
+{"round": 10, "ctx": 32768, "tokens_total": 86851, "device_used_MB": 3007, "vram_pages": 5456, "ddr5_pages": 3952, "demotions": 15424}
+{"rounds": 11, "decoded_tokens": 86851, "seconds": 1500.0, "peak_device_used_MB": 3007}
+1 passed in 1502.36s (0:25:02)

@@ -1,0 +1,6 @@
+{"empty_kernel_launch_floor_us": 3.47}
+{"H": 1, "G": 4, "D": 128, "bits": 6, "encode_q_us": 3.35, "seal_1page_all_heads_us": 6.68, "seal_64pages_us_per_page": 1.07, "seal_amortized_us_per_token": 0.052}
+{"H": 8, "G": 4, "D": 128, "bits": 6, "encode_q_us": 3.23, "seal_1page_all_heads_us": 12.84, "seal_64pages_us_per_page": 8.47, "seal_amortized_us_per_token": 0.1}
+{"H": 8, "G": 4, "D": 128, "bits": 4, "encode_q_us": 3.34, "seal_1page_all_heads_us": 11.31, "seal_64pages_us_per_page": 6.85, "seal_amortized_us_per_token": 0.088}
+{"H": 2, "G": 7, "D": 64, "bits": 6, "encode_q_us": 3.59, "seal_1page_all_heads_us": 7.91, "seal_64pages_us_per_page": 1.26, "seal_amortized_us_per_token": 0.062}
+{"H": 8, "G": 8, "D": 128, "bits": 6, "encode_q_us": 4.21, "seal_1page_all_heads_us": 12.84, "seal_64pages_us_per_page": 8.47, "seal_amortized_us_per_token": 0.1}

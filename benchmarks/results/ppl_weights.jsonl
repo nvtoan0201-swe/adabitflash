@@ -1,0 +1,6 @@
+{"weight_bits": 6, "placement": "vram", "replaced": 168, "fp16_bytes": 715653120, "packed_bytes": 273960960}
+{"ctx": 8192, "kind": "fp16", "ppl_prefill": 11.094487382167838, "ppl_decode": 15.932960479767768}
+{"ctx": 8192, "kind": "abf6", "ppl_prefill": 11.10942041044791, "ppl_decode": 15.888089062184537}
+{"weight_bits": 4, "placement": "vram", "replaced": 168, "fp16_bytes": 715653120, "packed_bytes": 184504320}
+{"ctx": 8192, "kind": "fp16", "ppl_prefill": 13.066885312222109, "ppl_decode": 19.040278198040554}
+{"ctx": 8192, "kind": "abf6", "ppl_prefill": 13.087002916785703, "ppl_decode": 19.152337675342824}

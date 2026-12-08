@@ -1,0 +1,2 @@
+{"ctx": 65536, "vram_budget_mb": -1, "prefill_s": 16.6, "kv_plus_activation_MB": 585.1, "torch_activation_peak_MB": 91.5, "abf_fixed_MB": 62.2, "abf_vram_pool_MB": 431.4, "abf_ddr5_pool_MB": 0.0, "device_used_peak_MB": 1859.9, "vram_pages": 12264, "ddr5_pages": 0}
+{"ctx": 65536, "vram_budget_mb": 0, "prefill_s": 116.5, "kv_plus_activation_MB": 153.7, "torch_activation_peak_MB": 91.5, "abf_fixed_MB": 62.2, "abf_vram_pool_MB": 0.0, "abf_ddr5_pool_MB": 431.4, "device_used_peak_MB": 1347.9, "vram_pages": 0, "ddr5_pages": 12264}

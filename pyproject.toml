@@ -1,0 +1,31 @@
+[project]
+name = "adabitflash"
+version = "1.0.0"
+description = "Bit-plane paged KV-cache attention (decode + chunked prefill) for long-context LLMs on 6 GB GPUs"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "nvtoan0201-swe" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/nvtoan0201-swe/adabitflash"
+
+[project.optional-dependencies]
+torch = ["torch>=2.4", "transformers>=4.50"]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["adabitflash*"]
+
+[tool.setuptools.package-data]
+adabitflash = ["ptx/*.ptx", "lib/*.so"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "gpu: needs an SM80+ NVIDIA GPU",
+  "slow: long-running (large contexts / real models)",
+  "model: needs a HuggingFace model in the local cache",
+]

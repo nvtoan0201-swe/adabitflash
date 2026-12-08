@@ -1,0 +1,8 @@
+{"ctx": 8192, "kind": "fp16", "acc": 1.0, "n": 10}
+{"ctx": 8192, "kind": "abf6", "acc": 1.0, "n": 10}
+{"ctx": 16384, "kind": "fp16", "acc": 1.0, "n": 10, "active_ratio_last_layer": null}
+{"ctx": 16384, "kind": "abf6", "acc": 1.0, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 32768, "kind": "abf6", "acc": 1.0, "n": 10, "active_ratio_last_layer": 0.99677734375}
+{"ctx": 32768, "kind": "fp16", "result": "OutOfMemoryError"}
+{"ctx": 65536, "kind": "abf6", "acc": 1.0, "n": 10, "active_ratio_last_layer": 1.0}
+{"ctx": 131072, "kind": "abf6", "acc": 1.0, "n": 10, "active_ratio_last_layer": 0.931982421875}

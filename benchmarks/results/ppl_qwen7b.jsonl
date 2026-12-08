@@ -1,0 +1,7 @@
+{"weight_bits": 4, "lm_head_bits": 6, "placement": "vram", "replaced": 197, "fp16_bytes": 14140571648, "packed_bytes": 3781865472}
+{"gpu_resident_MB": 3636}
+{"bits": "6", "exact_layers": []}
+{"bits": "4", "exact_layers": []}
+{"ctx": 8192, "kind": "fp16", "ppl_prefill": 5.5943118403605325, "ppl_decode": 8.031792985470293}
+{"ctx": 8192, "kind": "abf6", "ppl_prefill": 5.594104968877416, "ppl_decode": 8.032807254193694}
+{"ctx": 8192, "kind": "abf4", "ppl_prefill": 5.621889747672915, "ppl_decode": 8.179298037658485}

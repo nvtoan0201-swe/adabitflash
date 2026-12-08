@@ -1,0 +1,5 @@
+{"layer": 3, "oracle_tau8_union": 0.721, "pages_for_99.9pct_mass_median": 169, "of": 256, "max_logit": 27.4}
+{"layer": 10, "oracle_tau8_union": 0.239, "pages_for_99.9pct_mass_median": 69, "of": 256, "max_logit": 17.9}
+{"layer": 17, "oracle_tau8_union": 0.451, "pages_for_99.9pct_mass_median": 123, "of": 256, "max_logit": 28.2}
+{"layer": 24, "oracle_tau8_union": 0.493, "pages_for_99.9pct_mass_median": 182, "of": 256, "max_logit": 4.3}
+{"layer": 27, "oracle_tau8_union": 0.742, "pages_for_99.9pct_mass_median": 242, "of": 256, "max_logit": 227.0}

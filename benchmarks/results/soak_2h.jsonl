@@ -1,0 +1,15 @@
+{"round": 0, "ctx": 4096, "tokens_total": 2048, "device_used_MB": 2017, "vram_pages": 1504, "ddr5_pages": 0, "demotions": 0}
+{"round": 1, "ctx": 65536, "tokens_total": 4096, "device_used_MB": 3009, "vram_pages": 5456, "ddr5_pages": 11408, "demotions": 11408}
+{"round": 2, "ctx": 260095, "tokens_total": 6144, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 60048, "demotions": 71456}
+{"round": 3, "ctx": 131072, "tokens_total": 8192, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 27792, "demotions": 99248}
+{"round": 4, "ctx": 16384, "tokens_total": 10240, "device_used_MB": 3033, "vram_pages": 4576, "ddr5_pages": 0, "demotions": 99248}
+{"round": 5, "ctx": 4096, "tokens_total": 12288, "device_used_MB": 3033, "vram_pages": 1504, "ddr5_pages": 0, "demotions": 99248}
+{"round": 6, "ctx": 65536, "tokens_total": 14336, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 11408, "demotions": 110656}
+{"round": 7, "ctx": 260095, "tokens_total": 16384, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 60048, "demotions": 170704}
+{"round": 8, "ctx": 131072, "tokens_total": 18432, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 27792, "demotions": 198496}
+{"round": 9, "ctx": 16384, "tokens_total": 20480, "device_used_MB": 3033, "vram_pages": 4576, "ddr5_pages": 0, "demotions": 198496}
+{"round": 10, "ctx": 4096, "tokens_total": 22528, "device_used_MB": 3033, "vram_pages": 1504, "ddr5_pages": 0, "demotions": 198496}
+{"round": 11, "ctx": 65536, "tokens_total": 24576, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 11408, "demotions": 209904}
+{"round": 12, "ctx": 260095, "tokens_total": 25594, "device_used_MB": 3033, "vram_pages": 5456, "ddr5_pages": 59792, "demotions": 269696}
+{"rounds": 13, "decoded_tokens": 25594, "seconds": 7200.0, "peak_device_used_MB": 3033}
+1 passed in 7217.40s (2:00:17)
